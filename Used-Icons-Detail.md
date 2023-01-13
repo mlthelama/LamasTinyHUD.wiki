@@ -27,3 +27,4 @@ poison_default.png|[source](https://game-icons.net/1x1/lorc/poison-bottle.html)|
 armor_clothing.png|[source](https://game-icons.net/1x1/lucasms/shirt.html)|[author](https://game-icons.net/)
 armor_light.png|[source](https://game-icons.net/1x1/delapouite/leather-armor.html)|[author](https://delapouite.com/)
 armor_heavy.png|[source](https://game-icons.net/1x1/lorc/lamellar.html)|[author](https://lorcblog.blogspot.com/)
+scroll.png|[source](https://game-icons.net/1x1/lorc/tied-scroll.html)|[author](https://lorcblog.blogspot.com/)
